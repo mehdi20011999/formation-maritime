@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formation Transport Maritime &amp; Logistique Portuaire — Casablanca / Rabat</title>
+<meta name="description" content="Formation professionnelle en transport maritime et logistique portuaire. 1 mois, en ligne ou en présentiel à Casablanca et Rabat. Attestation délivrée, possibilité de stage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A1F33;
+  --navy-2:#10304D;
+  --sea:#0E3A5C;
+  --foam:#F5F8FA;
+  --mist:#D6E2EA;
+  --container:#E8622C;
+  --buoy:#F5B32F;
+  --ink:#12222F;
+  --line:rgba(255,255,255,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Public Sans',system-ui,sans-serif;
+  background:var(--foam);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:16px;
+}
+.mono{font-family:'IBM Plex Mono',monospace}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+/* ============ TOP BAR ============ */
+.topbar{
+  background:var(--navy);
+  color:var(--foam);
+  position:sticky;top:0;z-index:50;
+  border-bottom:1px solid var(--line);
+}
+.topbar .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  height:64px;
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:38px;height:38px;flex:none}
+.brand-name{font-family:'Archivo',sans-serif;font-stretch:80%;font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;line-height:1.2}
+.brand-name small{display:block;font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:10px;letter-spacing:.18em;color:var(--mist);opacity:.75}
+nav{display:flex;gap:26px;align-items:center}
+nav a{
+  text-decoration:none;font-size:13px;font-weight:600;
+  letter-spacing:.04em;color:var(--mist);
+  transition:color .2s;
+}
+nav a:hover{color:#fff}
+.nav-cta{
+  background:var(--container);color:#fff !important;
+  padding:9px 18px;font-family:'IBM Plex Mono',monospace;
+  font-size:12px;letter-spacing:.08em;
+  transition:background .2s;
+}
+.nav-cta:hover{background:#f8783f}
+.nav-toggle{display:none;background:none;border:none;color:var(--foam);font-size:26px;cursor:pointer;line-height:1}
+
+/* ============ PAVILLONS (signal flags) ============ */
+.flags{
+  display:flex;height:26px;overflow:hidden;
+}
+.flags span{flex:1;min-width:26px;position:relative}
+.f-a{background:linear-gradient(90deg,#fff 50%,#1a4a9e 50%)}
+.f-b{background:#c8102e;clip-path:polygon(0 0,100% 0,78% 50%,100% 100%,0 100%)}
+.f-c{background:repeating-linear-gradient(180deg,#1a4a9e 0 20%,#fff 20% 40%,#c8102e 40% 60%,#fff 60% 80%,#1a4a9e 80% 100%)}
+.f-d{background:linear-gradient(180deg,#F5B32F 0 30%,#1a4a9e 30% 70%,#F5B32F 70% 100%)}
+.f-e{background:linear-gradient(180deg,#1a4a9e 50%,#c8102e 50%)}
+.f-g{background:repeating-linear-gradient(90deg,#F5B32F 0 16.6%,#1a4a9e 16.6% 33.3%)}
+.f-h{background:linear-gradient(90deg,#fff 50%,#c8102e 50%)}
+.f-k{background:linear-gradient(90deg,#F5B32F 50%,#1a4a9e 50%)}
+
+/* ============ HERO ============ */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(245,179,47,.10), transparent 60%),
+    linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 78%, var(--sea) 100%);
+  color:var(--foam);
+  position:relative;
+  overflow:hidden;
+}
+/* carte marine : lignes de sonde */
+.hero::before{
+  content:"";
+  position:absolute;inset:0;
+  background-image:
+    repeating-radial-gradient(circle at 110% 10%, transparent 0 88px, rgba(255,255,255,.05) 88px 89px),
+    repeating-radial-gradient(circle at -10% 90%, transparent 0 120px, rgba(255,255,255,.04) 120px 121px);
+  pointer-events:none;
+}
+/* rose des vents */
+.compass{
+  position:absolute;top:70px;right:-40px;
+  width:340px;height:340px;opacity:.10;
+  pointer-events:none;
+  animation:compass-spin 90s linear infinite;
+}
+@keyframes compass-spin{to{transform:rotate(360deg)}}
+.hero-inner{
+  position:relative;
+  padding:88px 0 0;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'IBM Plex Mono',monospace;font-size:12px;
+  letter-spacing:.22em;text-transform:uppercase;
+  color:var(--buoy);
+  margin-bottom:28px;
+}
+.hero-tag::before{content:"⚓";font-size:15px}
+.hero h1{
+  font-family:'Archivo',sans-serif;font-stretch:75%;
+  font-weight:900;
+  font-size:clamp(40px,7vw,84px);
+  line-height:.98;
+  text-transform:uppercase;
+  letter-spacing:-.01em;
+  max-width:14ch;
+}
+.hero h1 .accent{color:var(--container)}
+.hero-sub{
+  margin-top:26px;max-width:52ch;
+  font-size:17px;color:var(--mist);
+}
+.hero-ctas{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;position:relative;z-index:3}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  text-decoration:none;font-weight:700;font-size:14px;
+  padding:15px 28px;letter-spacing:.03em;
+  transition:transform .15s,background .2s,border-color .2s;
+}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--container);color:#fff}
+.btn-primary:hover{background:#f8783f}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);color:var(--foam)}
+.btn-ghost:hover{border-color:#fff}
+
+/* ---- scène maritime : navire + vagues ---- */
+.sea-scene{
+  position:relative;
+  margin-top:30px;
+  height:270px;
+}
+.ship{
+  position:absolute;
+  left:50%;transform:translateX(-50%);
+  bottom:52px;
+  width:min(760px,92%);
+  animation:ship-bob 7s ease-in-out infinite;
+}
+@keyframes ship-bob{
+  0%,100%{transform:translateX(-50%) translateY(0) rotate(0deg)}
+  50%{transform:translateX(-50%) translateY(-9px) rotate(.5deg)}
+}
+.wave-band{
+  position:absolute;left:0;right:0;bottom:0;
+  height:110px;overflow:hidden;
+}
+.wave{
+  position:absolute;bottom:0;left:0;
+  width:200%;height:100%;
+  background-repeat:repeat-x;
+  background-size:50% 100%;
+}
+.wave-1{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 110' preserveAspectRatio='none'%3E%3Cpath d='M0,55 C150,15 300,15 450,55 C600,95 750,95 900,55 C1050,15 1200,15 1200,55 L1200,110 L0,110 Z' fill='%230E3A5C'/%3E%3C/svg%3E");
+  animation:wave-move 13s linear infinite;
+  opacity:.7;
+}
+.wave-2{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 110' preserveAspectRatio='none'%3E%3Cpath d='M0,65 C200,25 400,25 600,65 C800,105 1000,105 1200,65 L1200,110 L0,110 Z' fill='%23155A8A'/%3E%3C/svg%3E");
+  animation:wave-move 9s linear infinite reverse;
+  opacity:.55;
+  height:85%;
+}
+.wave-3{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 110' preserveAspectRatio='none'%3E%3Cpath d='M0,70 C180,40 360,40 540,70 C720,100 900,100 1200,70 L1200,110 L0,110 Z' fill='%23F5F8FA'/%3E%3C/svg%3E");
+  animation:wave-move 7s linear infinite;
+  height:60%;
+}
+@keyframes wave-move{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+/* manifest strip */
+.manifest{
+  position:relative;
+  background:var(--foam);
+  color:var(--ink);
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-bottom:1px solid var(--mist);
+}
+.manifest-cell{
+  padding:26px 20px;
+  border-right:1px solid var(--mist);
+  position:relative;
+}
+.manifest-cell:last-child{border-right:none}
+.manifest-cell .k{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:#6a7f8f;display:block;margin-bottom:6px;
+}
+.manifest-cell .v{
+  font-family:'Archivo',sans-serif;font-stretch:80%;
+  font-weight:800;font-size:19px;text-transform:uppercase;
+}
+.manifest-cell .v span{color:var(--container)}
+
+/* ============ SECTIONS ============ */
+section{padding:88px 0;position:relative}
+.sec-head{margin-bottom:52px}
+.sec-code{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--container);
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:14px;
+}
+.sec-code::after{content:"";flex:1;max-width:60px;height:1px;background:var(--container)}
+.sec-head h2{
+  font-family:'Archivo',sans-serif;font-stretch:78%;
+  font-weight:900;font-size:clamp(28px,4.5vw,46px);
+  text-transform:uppercase;line-height:1.05;
+}
+.sec-head p{margin-top:14px;max-width:60ch;color:#3d5060}
+
+/* pourquoi */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--mist)}
+.why-card{background:var(--foam);padding:32px 26px;position:relative}
+.why-card .icon{
+  width:46px;height:46px;margin-bottom:18px;
+  color:var(--container);
+}
+.why-card .icon svg{width:100%;height:100%}
+.why-card h3{font-family:'Archivo',sans-serif;font-stretch:82%;font-weight:800;font-size:18px;margin-bottom:10px;text-transform:uppercase}
+.why-card p{font-size:14.5px;color:#3d5060}
+
+/* séparateur vague sombre → clair et clair → sombre */
+.wave-sep{display:block;width:100%;height:64px}
+
+/* ============ PROGRAMME (signature) ============ */
+.programme{
+  background:
+    linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);
+  color:var(--foam);
+  overflow:hidden;
+}
+/* grue portuaire en filigrane */
+.crane{
+  position:absolute;right:-20px;bottom:0;
+  width:min(420px,55vw);opacity:.08;
+  pointer-events:none;
+}
+.programme .wrap{position:relative}
+.programme .sec-head h2{color:#fff}
+.programme .sec-head p{color:var(--mist)}
+.module{
+  border:1px solid var(--line);
+  margin-bottom:14px;
+  background:rgba(255,255,255,.03);
+  transition:border-color .2s;
+}
+.module:hover{border-color:rgba(255,255,255,.35)}
+.module-head{
+  display:grid;
+  grid-template-columns:110px 1fr auto;
+  align-items:center;
+  gap:20px;
+  padding:20px 24px;
+  cursor:pointer;
+  user-select:none;
+}
+/* code module = plaque de conteneur */
+.module-code{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;font-weight:600;letter-spacing:.1em;
+  color:var(--navy);
+  background:var(--buoy);
+  padding:7px 0;text-align:center;
+  box-shadow:inset 0 0 0 2px var(--navy), inset 0 0 0 4px var(--buoy);
+}
+.module-title{
+  font-family:'Archivo',sans-serif;font-stretch:82%;
+  font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.02em;
+}
+.module-toggle{
+  font-family:'IBM Plex Mono',monospace;font-size:20px;color:var(--mist);
+  width:32px;height:32px;display:grid;place-items:center;
+  border:1px solid var(--line);
+  transition:transform .25s;
+}
+.module.open .module-toggle{transform:rotate(45deg);color:var(--buoy)}
+.module-body{
+  max-height:0;overflow:hidden;
+  transition:max-height .35s ease;
+}
+.module.open .module-body{max-height:420px}
+.module-body ul{
+  list-style:none;
+  padding:0 24px 24px 154px;
+}
+.module-body li{
+  font-size:14.5px;color:var(--mist);
+  padding:7px 0 7px 24px;
+  position:relative;
+  border-top:1px solid rgba(255,255,255,.07);
+}
+.module-body li::before{
+  content:"⚓";position:absolute;left:0;top:8px;
+  font-size:11px;color:var(--container);
+}
+
+/* ============ MODALITÉS ============ */
+.modalites{
+  background:
+    radial-gradient(800px 300px at 100% 0%, rgba(232,98,44,.05), transparent 60%),
+    var(--foam);
+}
+.modal-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.info-rows{border-top:2px solid var(--ink)}
+.info-row{
+  display:grid;grid-template-columns:170px 1fr;
+  gap:18px;padding:18px 0;
+  border-bottom:1px solid var(--mist);
+}
+.info-row .k{
+  font-family:'IBM Plex Mono',monospace;font-size:11px;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--container);
+  padding-top:3px;
+}
+.info-row .v{font-size:15px}
+.info-row .v strong{font-weight:700}
+/* hublot */
+.public-box{
+  background:var(--navy);color:var(--foam);
+  padding:34px 30px;
+  position:relative;
+  overflow:hidden;
+}
+.public-box::after{
+  content:"";
+  position:absolute;right:-70px;top:-70px;
+  width:200px;height:200px;border-radius:50%;
+  border:14px solid rgba(245,179,47,.15);
+  box-shadow:0 0 0 8px rgba(255,255,255,.04);
+  pointer-events:none;
+}
+.public-box h3{
+  font-family:'Archivo',sans-serif;font-stretch:80%;
+  font-weight:800;font-size:19px;text-transform:uppercase;
+  margin-bottom:20px;color:var(--buoy);
+}
+.public-box ul{list-style:none;position:relative}
+.public-box li{
+  padding:12px 0 12px 32px;position:relative;
+  font-size:14.5px;color:var(--mist);
+  border-bottom:1px solid var(--line);
+}
+.public-box li:last-child{border-bottom:none}
+.public-box li::before{
+  content:"";position:absolute;left:0;top:16px;
+  width:16px;height:16px;
+  background:var(--container);
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%,25% 50%);
+}
+
+/* ============ CTA / CONTACT ============ */
+.contact{
+  background:linear-gradient(180deg,var(--container) 0%,#d5541f 100%);
+  color:#fff;position:relative;overflow:hidden;
+  padding-bottom:150px;
+}
+/* silhouette de conteneurs empilés */
+.containers-bg{
+  position:absolute;left:0;right:0;bottom:0;
+  height:130px;opacity:.16;pointer-events:none;
+}
+.contact .wrap{position:relative}
+.contact h2{
+  font-family:'Archivo',sans-serif;font-stretch:75%;
+  font-weight:900;font-size:clamp(32px,5vw,58px);
+  text-transform:uppercase;line-height:1;max-width:16ch;
+}
+.contact p{margin-top:18px;font-size:17px;max-width:50ch;opacity:.95}
+.contact-actions{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap}
+.contact .btn-dark{background:var(--navy);color:#fff}
+.contact .btn-dark:hover{background:#10304D}
+.contact .btn-white{background:#fff;color:var(--container)}
+.contact .btn-white:hover{background:var(--foam)}
+.contact-phone{
+  margin-top:34px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:14px;letter-spacing:.1em;
+}
+.contact-phone a{font-size:26px;font-weight:600;text-decoration:none;display:block;margin-top:4px}
+
+/* ============ FOOTER ============ */
+footer{background:var(--navy);color:var(--mist);padding:0 0 38px}
+footer .wrap{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:20px;flex-wrap:wrap;padding-top:34px;
+}
+footer .f-brand{font-family:'Archivo',sans-serif;font-stretch:80%;font-weight:800;font-size:14px;text-transform:uppercase;color:#fff}
+footer .f-meta{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em}
+
+/* WhatsApp float — bouée de sauvetage */
+.wa-float{
+  position:fixed;right:20px;bottom:20px;z-index:60;
+  width:58px;height:58px;border-radius:50%;
+  background:#1EBE5D;color:#fff;
+  display:grid;place-items:center;
+  text-decoration:none;
+  box-shadow:0 6px 20px rgba(0,0,0,.25), 0 0 0 5px rgba(30,190,93,.25);
+  transition:transform .15s;
+}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:860px){
+  .compass{width:220px;height:220px;top:40px;right:-70px}
+  .sea-scene{height:200px}
+  .ship{bottom:44px}
+  .manifest{grid-template-columns:repeat(2,1fr)}
+  .manifest-cell:nth-child(2){border-right:none}
+  .manifest-cell{border-bottom:1px solid var(--mist)}
+  .why-grid{grid-template-columns:1fr}
+  .modal-grid{grid-template-columns:1fr;gap:40px}
+  .module-head{grid-template-columns:86px 1fr auto;gap:12px;padding:16px}
+  .module-body ul{padding:0 16px 20px 16px}
+  .crane{opacity:.05}
+  nav{
+    display:none;
+    position:absolute;top:64px;left:0;right:0;
+    background:var(--navy);
+    flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--line);
+  }
+  nav.open{display:flex}
+  nav a{padding:16px 24px;border-top:1px solid var(--line)}
+  .nav-cta{margin:14px 24px}
+  .nav-toggle{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto}
+}
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<!-- ===== PAVILLONS DE SIGNALISATION ===== -->
+<div class="flags" aria-hidden="true">
+  <span class="f-a"></span><span class="f-b"></span><span class="f-c"></span><span class="f-d"></span>
+  <span class="f-e"></span><span class="f-g"></span><span class="f-h"></span><span class="f-k"></span>
+  <span class="f-a"></span><span class="f-b"></span><span class="f-c"></span><span class="f-d"></span>
+  <span class="f-e"></span><span class="f-g"></span><span class="f-h"></span><span class="f-k"></span>
+</div>
+
+<!-- ===== TOP BAR ===== -->
+<header class="topbar">
+  <div class="wrap">
+    <a href="#" class="brand">
+      <!-- Logo ancre + cercle -->
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" fill="none" stroke="#F5B32F" stroke-width="3"/>
+        <g stroke="#E8622C" stroke-width="3.4" fill="none" stroke-linecap="round">
+          <circle cx="24" cy="12.5" r="3.6"/>
+          <line x1="24" y1="16" x2="24" y2="35"/>
+          <line x1="17" y1="21" x2="31" y2="21"/>
+          <path d="M11.5 27 C13 34.5 18 38.5 24 38.5 C30 38.5 35 34.5 36.5 27 L32.5 29.5"/>
+          <path d="M11.5 27 L15.5 29.5" />
+        </g>
+      </svg>
+      <span class="brand-name">Formation Maritime<small>Casablanca · Rabat · En ligne</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav id="nav">
+      <a href="#pourquoi">La formation</a>
+      <a href="#programme">Programme</a>
+      <a href="#modalites">Modalités</a>
+      <a href="#contact" class="nav-cta">S'INSCRIRE</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <!-- Rose des vents -->
+  <svg class="compass" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-width="1"/>
+    <circle cx="100" cy="100" r="70" fill="none" stroke="#fff" stroke-width=".6"/>
+    <g fill="#fff">
+      <polygon points="100,8 108,100 100,192 92,100"/>
+      <polygon points="8,100 100,92 192,100 100,108"/>
+      <polygon points="35,35 104,96 165,165 96,104" opacity=".5"/>
+      <polygon points="165,35 104,104 35,165 96,96" opacity=".5"/>
+    </g>
+    <circle cx="100" cy="100" r="9" fill="#F5B32F"/>
+  </svg>
+
+  <div class="wrap hero-inner">
+    <span class="hero-tag">Session ouverte — Inscription immédiate</span>
+    <h1>Transport <span class="accent">Maritime</span> &amp; Logistique Portuaire</h1>
+    <p class="hero-sub">Une formation professionnelle intensive d'un mois pour intégrer le secteur du commerce maritime international : documents de transport, opérations portuaires, douane, sûreté et logistique multimodale.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-primary">Réserver ma place</a>
+      <a href="#programme" class="btn btn-ghost">Voir le programme</a>
+    </div>
+  </div>
+
+  <!-- Scène maritime : porte-conteneurs sur les vagues -->
+  <div class="sea-scene" aria-hidden="true">
+    <svg class="ship" viewBox="0 0 760 200" xmlns="http://www.w3.org/2000/svg">
+      <!-- fumée -->
+      <g fill="#D6E2EA" opacity=".35">
+        <circle cx="612" cy="34" r="7"><animate attributeName="cy" values="34;18;34" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;0;.35" dur="6s" repeatCount="indefinite"/></circle>
+        <circle cx="626" cy="26" r="5"><animate attributeName="cy" values="26;10;26" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".3;0;.3" dur="7s" repeatCount="indefinite"/></circle>
+      </g>
+      <!-- cheminée -->
+      <rect x="596" y="40" width="34" height="46" fill="#E8622C"/>
+      <rect x="596" y="40" width="34" height="10" fill="#0A1F33"/>
+      <!-- passerelle / château -->
+      <rect x="560" y="62" width="106" height="62" fill="#F5F8FA"/>
+      <rect x="570" y="72" width="86" height="9" fill="#0E3A5C" opacity=".8"/>
+      <rect x="570" y="88" width="86" height="9" fill="#0E3A5C" opacity=".8"/>
+      <rect x="570" y="104" width="86" height="9" fill="#0E3A5C" opacity=".8"/>
+      <!-- mât -->
+      <line x1="613" y1="40" x2="613" y2="16" stroke="#D6E2EA" stroke-width="3"/>
+      <circle cx="613" cy="13" r="3.4" fill="#F5B32F"/>
+      <!-- conteneurs empilés -->
+      <g>
+        <rect x="88"  y="96" width="66" height="28" fill="#E8622C"/>
+        <rect x="158" y="96" width="66" height="28" fill="#F5B32F"/>
+        <rect x="228" y="96" width="66" height="28" fill="#155A8A"/>
+        <rect x="298" y="96" width="66" height="28" fill="#E8622C"/>
+        <rect x="368" y="96" width="66" height="28" fill="#1EBE5D"/>
+        <rect x="438" y="96" width="66" height="28" fill="#F5B32F"/>
+        <rect x="508" y="96" width="46" height="28" fill="#155A8A"/>
+        <rect x="122" y="64" width="66" height="28" fill="#155A8A"/>
+        <rect x="192" y="64" width="66" height="28" fill="#E8622C"/>
+        <rect x="262" y="64" width="66" height="28" fill="#F5B32F"/>
+        <rect x="332" y="64" width="66" height="28" fill="#155A8A"/>
+        <rect x="402" y="64" width="66" height="28" fill="#E8622C"/>
+        <rect x="192" y="32" width="66" height="28" fill="#1EBE5D"/>
+        <rect x="262" y="32" width="66" height="28" fill="#E8622C"/>
+        <rect x="332" y="32" width="66" height="28" fill="#F5B32F"/>
+        <!-- nervures des conteneurs -->
+        <g stroke="#0A1F33" stroke-width="1.4" opacity=".28">
+          <line x1="110" y1="96" x2="110" y2="124"/><line x1="132" y1="96" x2="132" y2="124"/>
+          <line x1="180" y1="96" x2="180" y2="124"/><line x1="202" y1="96" x2="202" y2="124"/>
+          <line x1="250" y1="96" x2="250" y2="124"/><line x1="272" y1="96" x2="272" y2="124"/>
+          <line x1="320" y1="96" x2="320" y2="124"/><line x1="342" y1="96" x2="342" y2="124"/>
+          <line x1="390" y1="96" x2="390" y2="124"/><line x1="412" y1="96" x2="412" y2="124"/>
+          <line x1="460" y1="96" x2="460" y2="124"/><line x1="482" y1="96" x2="482" y2="124"/>
+          <line x1="144" y1="64" x2="144" y2="92"/><line x1="166" y1="64" x2="166" y2="92"/>
+          <line x1="214" y1="64" x2="214" y2="92"/><line x1="236" y1="64" x2="236" y2="92"/>
+          <line x1="284" y1="64" x2="284" y2="92"/><line x1="306" y1="64" x2="306" y2="92"/>
+          <line x1="354" y1="64" x2="354" y2="92"/><line x1="376" y1="64" x2="376" y2="92"/>
+          <line x1="424" y1="64" x2="424" y2="92"/><line x1="446" y1="64" x2="446" y2="92"/>
+          <line x1="214" y1="32" x2="214" y2="60"/><line x1="236" y1="32" x2="236" y2="60"/>
+          <line x1="284" y1="32" x2="284" y2="60"/><line x1="306" y1="32" x2="306" y2="60"/>
+          <line x1="354" y1="32" x2="354" y2="60"/><line x1="376" y1="32" x2="376" y2="60"/>
+        </g>
+      </g>
+      <!-- coque -->
+      <path d="M40 128 L720 128 L688 176 C686 181 680 184 674 184 L112 184 C98 184 86 178 78 167 Z" fill="#0A1F33"/>
+      <path d="M40 128 L720 128 L712 140 L48 140 Z" fill="#E8622C"/>
+      <!-- nom du navire -->
+      <text x="380" y="168" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="15" letter-spacing="4" fill="#F5F8FA" opacity=".85">CASABLANCA ★ EXPRESS</text>
+      <!-- hublots -->
+      <circle cx="130" cy="156" r="4" fill="#F5B32F" opacity=".7"/>
+      <circle cx="152" cy="156" r="4" fill="#F5B32F" opacity=".7"/>
+      <circle cx="174" cy="156" r="4" fill="#F5B32F" opacity=".7"/>
+    </svg>
+    <div class="wave-band">
+      <div class="wave wave-1"></div>
+      <div class="wave wave-2"></div>
+      <div class="wave wave-3"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BANDE MANIFESTE ===== -->
+<div class="manifest" role="list" aria-label="Informations clés">
+  <div class="manifest-cell" role="listitem">
+    <span class="k">Durée</span>
+    <span class="v">1 mois <span>intensif</span></span>
+  </div>
+  <div class="manifest-cell" role="listitem">
+    <span class="k">Format</span>
+    <span class="v">Présentiel <span>ou</span> en ligne</span>
+  </div>
+  <div class="manifest-cell" role="listitem">
+    <span class="k">Lieux</span>
+    <span class="v">Casablanca <span>·</span> Rabat</span>
+  </div>
+  <div class="manifest-cell" role="listitem">
+    <span class="k">Certification</span>
+    <span class="v">Attestation <span>+</span> stage</span>
+  </div>
+</div>
+
+<!-- ===== POURQUOI ===== -->
+<section id="pourquoi">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-code">Réf. FM-01 / Présentation</span>
+      <h2>Un secteur qui recrute, une formation qui prépare</h2>
+      <p>Plus de 90 % du commerce extérieur marocain passe par la mer. Avec des ports comme Tanger Med et Casablanca, le secteur maritime et logistique offre des débouchés concrets : transitaires, agents maritimes, opérateurs portuaires, services douaniers et logistique internationale.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <span class="icon" aria-hidden="true">
+          <!-- barre de navire -->
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <circle cx="24" cy="24" r="10"/>
+            <circle cx="24" cy="24" r="17"/>
+            <line x1="24" y1="2" x2="24" y2="14"/><line x1="24" y1="34" x2="24" y2="46"/>
+            <line x1="2" y1="24" x2="14" y2="24"/><line x1="34" y1="24" x2="46" y2="24"/>
+            <line x1="8.5" y1="8.5" x2="17" y2="17"/><line x1="31" y1="31" x2="39.5" y2="39.5"/>
+            <line x1="39.5" y1="8.5" x2="31" y2="17"/><line x1="17" y1="31" x2="8.5" y2="39.5"/>
+          </svg>
+        </span>
+        <h3>Cours + ateliers pratiques</h3>
+        <p>Chaque notion théorique est appliquée en atelier : lecture d'un connaissement réel, remplissage d'un manifeste, simulation d'une opération de dédouanement.</p>
+      </div>
+      <div class="why-card">
+        <span class="icon" aria-hidden="true">
+          <!-- document tamponné -->
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4 h18 l8 8 v32 h-26 z"/>
+            <path d="M30 4 v8 h8"/>
+            <line x1="18" y1="22" x2="32" y2="22"/>
+            <line x1="18" y1="29" x2="32" y2="29"/>
+            <circle cx="31" cy="38" r="5.5" stroke="#F5B32F"/>
+          </svg>
+        </span>
+        <h3>Attestation délivrée</h3>
+        <p>À l'issue de la formation, vous recevez une attestation valorisant vos nouvelles compétences auprès des employeurs du secteur.</p>
+      </div>
+      <div class="why-card">
+        <span class="icon" aria-hidden="true">
+          <!-- grue + conteneur -->
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="10" y1="44" x2="10" y2="8"/>
+            <line x1="10" y1="8" x2="42" y2="8"/>
+            <line x1="10" y1="20" x2="26" y2="8"/>
+            <line x1="34" y1="8" x2="34" y2="20"/>
+            <rect x="27" y="20" width="14" height="10" stroke="#F5B32F"/>
+            <line x1="4" y1="44" x2="44" y2="44"/>
+          </svg>
+        </span>
+        <h3>Stage possible</h3>
+        <p>Possibilité de stage en entreprise ou en zone portuaire pour mettre le pied dans le milieu professionnel dès la fin de la formation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- vague de transition clair → sombre -->
+<svg class="wave-sep" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true" style="background:var(--foam)">
+  <path d="M0,32 C200,64 400,0 600,32 C800,64 1000,0 1200,32 L1200,64 L0,64 Z" fill="#0A1F33"/>
+</svg>
+
+<!-- ===== PROGRAMME ===== -->
+<section id="programme" class="programme" style="margin-top:-1px">
+  <!-- grue portuaire en filigrane -->
+  <svg class="crane" viewBox="0 0 420 360" aria-hidden="true" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round">
+    <line x1="90" y1="360" x2="90" y2="60"/>
+    <line x1="150" y1="360" x2="150" y2="60"/>
+    <line x1="90" y1="150" x2="150" y2="90"/>
+    <line x1="90" y1="90" x2="150" y2="150"/>
+    <line x1="90" y1="240" x2="150" y2="180"/>
+    <line x1="90" y1="180" x2="150" y2="240"/>
+    <line x1="40" y1="60" x2="400" y2="60"/>
+    <line x1="120" y1="60" x2="120" y2="20"/>
+    <line x1="120" y1="20" x2="300" y2="60"/>
+    <line x1="330" y1="60" x2="330" y2="170"/>
+    <rect x="295" y="170" width="70" height="44"/>
+  </svg>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-code" style="color:var(--buoy)">Réf. FM-02 / Manifeste de formation</span>
+      <h2>Le programme, module par module</h2>
+      <p>Cinq modules progressifs, du fonctionnement global du commerce maritime jusqu'à la logistique multimodale. Cliquez sur un module pour voir son contenu.</p>
+    </div>
+
+    <div class="module open">
+      <div class="module-head" onclick="toggleModule(this)" role="button" tabindex="0" aria-expanded="true">
+        <span class="module-code">MOD-01</span>
+        <span class="module-title">Le commerce maritime international</span>
+        <span class="module-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="module-body">
+        <ul>
+          <li>Acteurs de la chaîne : armateurs, transitaires, agents maritimes, consignataires</li>
+          <li>Grandes routes maritimes et types de navires</li>
+          <li>Le rôle des ports marocains : Casablanca, Tanger Med, Agadir</li>
+          <li>Incoterms® et répartition des responsabilités</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="module">
+      <div class="module-head" onclick="toggleModule(this)" role="button" tabindex="0" aria-expanded="false">
+        <span class="module-code">MOD-02</span>
+        <span class="module-title">Documents de transport</span>
+        <span class="module-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="module-body">
+        <ul>
+          <li>Le connaissement (Bill of Lading) : fonctions, types, mentions obligatoires</li>
+          <li>Le manifeste de cargaison : lecture et établissement</li>
+          <li>Documents annexes : liste de colisage, certificat d'origine, facture commerciale</li>
+          <li>Atelier pratique : constitution d'un dossier documentaire complet</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="module">
+      <div class="module-head" onclick="toggleModule(this)" role="button" tabindex="0" aria-expanded="false">
+        <span class="module-code">MOD-03</span>
+        <span class="module-title">Opérations portuaires &amp; douanières</span>
+        <span class="module-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="module-body">
+        <ul>
+          <li>Escale du navire : de l'annonce d'arrivée au départ</li>
+          <li>Manutention, stockage et circuit du conteneur dans le port</li>
+          <li>Procédures douanières : déclaration, régimes économiques, PortNet</li>
+          <li>Simulation : suivi d'une opération d'import de bout en bout</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="module">
+      <div class="module-head" onclick="toggleModule(this)" role="button" tabindex="0" aria-expanded="false">
+        <span class="module-code">MOD-04</span>
+        <span class="module-title">Sécurité &amp; sûreté maritime</span>
+        <span class="module-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="module-body">
+        <ul>
+          <li>Normes internationales : conventions SOLAS et code ISPS</li>
+          <li>Sûreté des installations portuaires et contrôle d'accès</li>
+          <li>Marchandises dangereuses : notions du code IMDG</li>
+          <li>Responsabilités et bonnes pratiques sur le terrain</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="module">
+      <div class="module-head" onclick="toggleModule(this)" role="button" tabindex="0" aria-expanded="false">
+        <span class="module-code">MOD-05</span>
+        <span class="module-title">Logistique multimodale</span>
+        <span class="module-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="module-body">
+        <ul>
+          <li>Articulation mer / route / rail : le transport de bout en bout</li>
+          <li>Le conteneur comme unité de la chaîne multimodale</li>
+          <li>Coûts, délais et choix du schéma logistique</li>
+          <li>Étude de cas : acheminer une marchandise de Shanghai à Casablanca</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- vague de transition sombre → clair -->
+<svg class="wave-sep" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true" style="background:var(--navy-2)">
+  <path d="M0,32 C200,0 400,64 600,32 C800,0 1000,64 1200,32 L1200,64 L0,64 Z" fill="#F5F8FA"/>
+</svg>
+
+<!-- ===== MODALITÉS ===== -->
+<section id="modalites" class="modalites" style="margin-top:-1px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-code">Réf. FM-03 / Modalités</span>
+      <h2>Informations pratiques</h2>
+    </div>
+    <div class="modal-grid">
+      <div class="info-rows">
+        <div class="info-row">
+          <span class="k">Durée</span>
+          <span class="v"><strong>1 mois</strong> — cours et ateliers pratiques</span>
+        </div>
+        <div class="info-row">
+          <span class="k">Format</span>
+          <span class="v">En ligne <strong>ou</strong> en présentiel à <strong>Casablanca</strong> et <strong>Rabat</strong></span>
+        </div>
+        <div class="info-row">
+          <span class="k">Démarrage</span>
+          <span class="v"><strong>Immédiat</strong> — nouvelle session dès la constitution du groupe</span>
+        </div>
+        <div class="info-row">
+          <span class="k">Certification</span>
+          <span class="v">Attestation de formation délivrée en fin de parcours</span>
+        </div>
+        <div class="info-row">
+          <span class="k">Stage</span>
+          <span class="v">Possibilité de stage en entreprise ou en zone portuaire</span>
+        </div>
+        <div class="info-row">
+          <span class="k">Inscription</span>
+          <span class="v">Par téléphone ou WhatsApp au <a href="tel:+212643908074"><strong>06 43 90 80 74</strong></a></span>
+        </div>
+      </div>
+      <div class="public-box">
+        <h3>À qui s'adresse cette formation ?</h3>
+        <ul>
+          <li>Étudiants en logistique, commerce international ou transport</li>
+          <li>Professionnels en reconversion vers le secteur maritime</li>
+          <li>Salariés du transport souhaitant se spécialiser</li>
+          <li>Toute personne motivée souhaitant intégrer le secteur portuaire</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+  <!-- conteneurs empilés en silhouette -->
+  <svg class="containers-bg" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true" fill="#0A1F33">
+    <rect x="0" y="86" width="150" height="44"/><rect x="156" y="86" width="150" height="44"/>
+    <rect x="312" y="86" width="150" height="44"/><rect x="468" y="86" width="150" height="44"/>
+    <rect x="624" y="86" width="150" height="44"/><rect x="780" y="86" width="150" height="44"/>
+    <rect x="936" y="86" width="150" height="44"/><rect x="1092" y="86" width="150" height="44"/>
+    <rect x="78" y="40" width="150" height="44"/><rect x="234" y="40" width="150" height="44"/>
+    <rect x="546" y="40" width="150" height="44"/><rect x="858" y="40" width="150" height="44"/>
+    <rect x="1014" y="40" width="150" height="44"/>
+    <rect x="156" y="-6" width="150" height="44"/><rect x="624" y="-6" width="150" height="44"/>
+  </svg>
+  <div class="wrap">
+    <span class="sec-code" style="color:#fff">Réf. FM-04 / Inscription</span>
+    <h2>Embarquez dès maintenant</h2>
+    <p>Les places sont limitées pour garantir un suivi de qualité. Contactez-nous pour réserver la vôtre ou poser vos questions — réponse rapide assurée.</p>
+    <div class="contact-actions">
+      <a class="btn btn-dark" href="tel:+212643908074">📞 Appeler maintenant</a>
+      <a class="btn btn-white" href="https://wa.me/212643908074?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20formation%20en%20transport%20maritime." target="_blank" rel="noopener">💬 WhatsApp</a>
+    </div>
+    <div class="contact-phone">
+      VOTRE FORMATEUR — MARWANE AMMOU
+      <a href="tel:+212643908074">06 43 90 80 74</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="flags" aria-hidden="true">
+    <span class="f-k"></span><span class="f-h"></span><span class="f-g"></span><span class="f-e"></span>
+    <span class="f-d"></span><span class="f-c"></span><span class="f-b"></span><span class="f-a"></span>
+    <span class="f-k"></span><span class="f-h"></span><span class="f-g"></span><span class="f-e"></span>
+    <span class="f-d"></span><span class="f-c"></span><span class="f-b"></span><span class="f-a"></span>
+  </div>
+  <div class="wrap">
+    <span class="f-brand">⚓ Formation Transport Maritime &amp; Logistique Portuaire</span>
+    <span class="f-meta">CASABLANCA · RABAT · EN LIGNE — © 2026</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/212643908074?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20formation%20en%20transport%20maritime." target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.6.8 5 2.3 7L4 29l7.2-2.2c1.9 1 4 1.6 6.2 1.6h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.3 1.3-4.1-.3-.4C5.7 18.9 5.1 17 5.1 15 5.1 9 10 4.1 16 4.1S26.9 9 26.9 15 22 25.4 16 25.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+function toggleModule(head){
+  var mod = head.parentElement;
+  var open = mod.classList.toggle('open');
+  head.setAttribute('aria-expanded', open);
+}
+document.querySelectorAll('.module-head').forEach(function(h){
+  h.addEventListener('keydown', function(e){
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleModule(h);}
+  });
+});
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click', function(){document.getElementById('nav').classList.remove('open');});
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+=====================================================
+ SITE WEB — FORMATION TRANSPORT MARITIME
+ Casablanca · Rabat · En ligne
+=====================================================
+
+CONTENU DU DOSSIER
+------------------
+index.html  → le site complet (une seule page, tout inclus)
+
+Le fichier "index.html" contient tout : design, images (SVG),
+animations. Aucun autre fichier n'est nécessaire.
+
+COMMENT METTRE LE SITE EN LIGNE (GRATUIT)
+-----------------------------------------
+
+OPTION 1 — NETLIFY (le plus simple, recommandé)
+1. Allez sur https://app.netlify.com/drop
+2. Créez un compte gratuit (email ou Google)
+3. Glissez-déposez ce dossier (ou le fichier ZIP) sur la page
+4. Votre site est en ligne en quelques secondes !
+5. Vous pouvez changer le nom du site dans
+   Site settings → Change site name
+   Exemple : formation-maritime-maroc.netlify.app
+
+OPTION 2 — VERCEL
+1. Allez sur https://vercel.com
+2. Créez un compte gratuit
+3. "Add New Project" → glissez le dossier
+
+OPTION 3 — GITHUB PAGES
+1. Créez un compte sur https://github.com
+2. Créez un dépôt nommé : votrenom.github.io
+3. Ajoutez le fichier index.html
+4. Le site sera visible sur https://votrenom.github.io
+
+OPTION 4 — HÉBERGEUR CLASSIQUE (cPanel, OVH, etc.)
+1. Connectez-vous à votre espace d'hébergement
+2. Ouvrez le gestionnaire de fichiers (ou FTP)
+3. Placez index.html dans le dossier "public_html" ou "www"
+
+NOM DE DOMAINE PERSONNALISÉ (optionnel)
+---------------------------------------
+Pour avoir une adresse comme formation-maritime.ma :
+- Achetez un domaine (ex: chez OVH, Namecheap, ou un
+  registrar marocain pour les .ma)
+- Reliez-le à Netlify/Vercel dans les paramètres du site
+  (Domain settings → Add custom domain)
+
+MODIFIER LE SITE
+----------------
+Ouvrez index.html avec un éditeur de texte (Notepad++,
+VS Code...). Les textes sont faciles à repérer et modifier.
+Numéro de téléphone : cherchez "0643908074" pour le changer
+partout d'un coup (liens tel: et WhatsApp).
+
+Bon vent ! ⚓
